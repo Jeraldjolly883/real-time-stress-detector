@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.pyc
+__pycache__/
+.env
+.DS_Store
+*.local
+webapp/node_modules/
+webapp/dist/
